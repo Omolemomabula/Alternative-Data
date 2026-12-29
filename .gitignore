@@ -1,1 +1,28 @@
 
+# Python virtual environments - exclude locally installed packages
+.venv/
+venv/
+
+# Python cache files - exclude automatically generated compiled files
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook checkpoints - exclude automatic notebook backups
+.ipynb_checkpoints/
+
+# Sensitive files - prevent accidental exposure of credentials and API keys
+.env
+.env.*
+kaggle.json
+
+# Operating system files - exclude unnecessary system-generated files
+.DS_Store
+Thumbs.db
+
+# Raw datasets - prevent large datasets from being tracked by Git
+data/
+*.csv
+
+# Editor-specific settings - exclude personal VS Code configurations
+.vscode/
