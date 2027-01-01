@@ -13,10 +13,16 @@ Limited credit activity does not necessarily indicate financial instability or a
 To investigate whether integrating alternative financial and behavioural data with traditional credit information can improve creditworthiness assessment and support more informed lending decisions.
 
 ## 4. Research objectives
-- To develop and compare machine learning models using traditional credit information, supplementary financial and behavioural indicators, and a combination of both.
 - To investigate the limitations of relying solely on traditional credit information when assessing an individual's creditworthiness.
+- To develop and compare machine learning models using traditional credit information, alternative financial and behavioural data, and a combination of both.
 - To evaluate whether integrating alternative financial and behavioural data with traditional credit information improves credit risk prediction compared to relying solely on traditional credit information.
-- To assess the potential of the combined approach to identify creditworthy applicants with limited credit history without increasing lending risk.
+- To assess the potential of alternative financial and behavioural data, both independently and in combination with traditional credit information, to identify creditworthy applicants with limited or no credit history while maintaining acceptable levels of lending risk.
 
-## 3. Dataset
+## 4. Research questions
+- What are the limitations of relying solely on traditional credit information when assessing an individual's creditworthiness?
+- How effective is alternative financial and behavioural data in assessing the creditworthiness of individuals in the absence of traditional credit information?
+- Does integrating alternative financial and behavioural data with traditional credit information improve credit risk prediction compared to relying solely on traditional credit information?
+- How does incorporating alternative financial and behavioural data affect credit approval rates and default risk among applicants with limited or no credit history?
+
+## 5. Dataset
 Access the dataset here: https://www.kaggle.com/competitions/home-credit-default-risk/data
