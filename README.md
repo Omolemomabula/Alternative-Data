@@ -18,11 +18,25 @@ To investigate whether integrating alternative financial and behavioural data wi
 - To evaluate whether integrating alternative financial and behavioural data with traditional credit information improves credit risk prediction compared to relying solely on traditional credit information.
 - To assess the potential of alternative financial and behavioural data, both independently and in combination with traditional credit information, to identify creditworthy applicants with limited or no credit history while maintaining acceptable levels of lending risk.
 
-## 4. Research questions
+## 5. Research questions
 - What are the limitations of relying solely on traditional credit information when assessing an individual's creditworthiness?
 - How effective is alternative financial and behavioural data in assessing the creditworthiness of individuals in the absence of traditional credit information?
 - Does integrating alternative financial and behavioural data with traditional credit information improve credit risk prediction compared to relying solely on traditional credit information?
 - How does incorporating alternative financial and behavioural data affect credit approval rates and default risk among applicants with limited or no credit history?
 
-## 5. Dataset
-Access the dataset here: https://www.kaggle.com/competitions/home-credit-default-risk/data
+## 6. Dataset description
+### 6.1 Dataset overview
+This project uses the Home Credit Default Risk dataset, which contains financial, demographic, historical credit and repayment information about loan applicants. The dataset provides a basis for investigating the effectiveness of different sources of information in assessing creditworthiness and predicting credit risk.
+
+### 6.2 Dataset selection 
+The following datasets have been selected based on their relevance to the research objectives:
+- "application_train.csv": Contains applicant-level information, including income, employment status, household characteristics, loan application details and the target variable. It serves as the primary dataset for assessing applicants' financial circumstances and predicting repayment difficulties.
+- "bureau.csv": Contains historical credit information reported by other financial institutions, including existing and previous credit obligations, outstanding balances and overdue payments. It provides a basis for assessing applicants using traditional credit information.
+- "installments_payments.csv": Contains historical loan repayment records, including scheduled payment amounts, actual payment amounts and payment dates. It provides supplementary behavioural information for assessing repayment consistency and historical payment performanc
+
+### 6.3 Dataset limitations
+Although the selected datasets contain various financial and behavioural indicators, they do not provide everyday financial transaction records, such as rental payments, utility payments, insurance payments and general spending patterns. Access to detailed personal financial information is often restricted due to privacy, confidentiality and data protection requirements, including those established under the Protection of Personal Information Act (POPIA) in South Africa.
+
+Consequently, this project utilises the available non-credit financial indicators and supplementary credit-related behavioural information to assess creditworthiness. However, historical loan repayments remain credit-related information and cannot be used as an independent source of alternative data for individuals without credit history. These limitations may affect the comprehensiveness of the creditworthiness assessment and the extent to which the research findings can be generalised to individuals with limited or no credit history.
+
+Dataset source: https://www.kaggle.com/competitions/home-credit-default-risk/data
