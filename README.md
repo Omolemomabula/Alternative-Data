@@ -40,3 +40,5 @@ Although the selected datasets contain various financial and behavioural indicat
 Consequently, this project utilises the available non-credit financial indicators and supplementary credit-related behavioural information to assess creditworthiness. However, historical loan repayments remain credit-related information and cannot be used as an independent source of alternative data for individuals without credit history. These limitations may affect the comprehensiveness of the creditworthiness assessment and the extent to which the research findings can be generalised to individuals with limited or no credit history.
 
 Dataset source: https://www.kaggle.com/competitions/home-credit-default-risk/data
+
+## 7. Methodology
